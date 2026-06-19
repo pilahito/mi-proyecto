@@ -1,0 +1,289 @@
+═══════════════════════════════════════════════════
+  CRIS — AUDITORÍA COMPLETA DEL SISTEMA
+  2026-06-19 21:08:02
+═══════════════════════════════════════════════════
+
+── HARDWARE ──
+Nombre del modelo:                        12th Gen Intel(R) Core(TM) i5-12400F
+«Socket(s)»:                              1
+CPU MHz máx.:                             4400,0000
+CPU MHz mín.:                             800,0000
+               total       usado       libre  compartido   búf/caché  disponible
+Mem:            31Gi       8,5Gi       3,5Gi       272Mi        19Gi        22Gi
+Inter:         2,0Gi          0B       2,0Gi
+NAME          SIZE TYPE MOUNTPOINT
+loop0           4K loop /snap/bare/5
+loop1        63,8M loop /snap/core20/2866
+loop2          74M loop /snap/core22/2193
+loop3          74M loop /snap/core22/2411
+loop4        66,8M loop /snap/core24/1643
+loop5       250,8M loop /snap/firefox/7559
+loop6       252,4M loop /snap/firefox/8504
+loop7         516M loop /snap/gnome-42-2204/202
+loop8       606,1M loop /snap/gnome-46-2404/153
+loop9        91,7M loop /snap/gtk-common-themes/1535
+loop10        395M loop /snap/mesa-2404/1165
+loop11         51M loop /snap/nativefier/33
+loop12      787,4M loop /snap/open-webui/82
+loop13       48,1M loop /snap/snapd/25935
+loop14       49,3M loop /snap/snapd/26865
+loop15       86,2M loop /snap/telegram-desktop/6994
+loop16       89,2M loop /snap/telegram-desktop/7014
+loop17      227,5M loop /snap/thunderbird/1017
+loop18      210,8M loop /snap/thunderbird/1155
+loop19      531,4M loop /snap/gnome-42-2204/247
+sda           1,8T disk 
+└─sda1        1,8T part 
+sdb           1,8T disk 
+└─sdb1        1,8T part 
+sdc         232,9G disk 
+├─sdc1        100M part 
+├─sdc2         16M part 
+├─sdc3      231,9G part 
+└─sdc4        871M part 
+nvme0n1     931,5G disk 
+├─nvme0n1p1 467,3G part 
+├─nvme0n1p2   513M part /boot/efi
+└─nvme0n1p3 463,7G part /
+nvme1n1       1,8T disk 
+└─nvme1n1p1   1,8T part 
+
+── GPU ──
+01:00.0 VGA compatible controller: NVIDIA Corporation GA106 [GeForce RTX 3060 Lite Hash Rate] (rev a1)
+01:00.1 Audio device: NVIDIA Corporation GA106 High Definition Audio Controller (rev a1)
+NVIDIA GeForce RTX 3060, 58, 12288 MiB, 782 MiB
+
+── SISTEMA OPERATIVO ──
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+VERSION_ID="24.04"
+VERSION="24.04.4 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+6.8.0-124-generic
+ 21:08:02 up  1:36,  1 user,  load average: 0,81, 1,20, 1,88
+
+── DOCKER — CONTENEDORES ──
+NAMES           IMAGE                                STATUS                          PORTS
+open-terminal   ghcr.io/open-webui/open-terminal     Up 27 minutes                   8000/tcp
+open-webui      ghcr.io/open-webui/open-webui:main   Up 31 minutes (healthy)         0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp
+searxng         searxng/searxng:latest               Restarting (1) 23 seconds ago   
+ollama          ollama/ollama                        Up 2 hours                      
+
+── DOCKER — REDES ──
+NETWORK ID     NAME                   DRIVER    SCOPE
+b012e5ca48f3   ai-assistant_default   bridge    local
+f2f200888234   bridge                 bridge    local
+17e99b5109a0   host                   host      local
+76f300e5f818   ia-local_ai-network    bridge    local
+2e141ee0ecd4   none                   null      local
+
+── DOCKER — VOLÚMENES ──
+DRIVER    VOLUME NAME
+local     7a9df9276d80d4964e6e4f83e95214d21fa0a4949ae60dfc4c9b3414927fc8f2
+local     98b022474f508981896dadb1ae2aa1a0db85d808b450a4b786cf60412783e992
+local     a3ab9a648bb8cb1ac64025b72c0da75a61b0772d6ecca3d90e4e4ad48553a826
+local     ai-assistant_ollama
+local     ai-assistant_open-webui
+local     b46edcd65ef08440961228c60f67bf6260e9f41f46aecbc656c13fcc0ec3d0c6
+local     d73c7659c1d1631519d1830e3752cb3d3ca6d7132cc001b782298a451f716117
+local     df6992051d1b7e37a6faf879e6565b362db40dd1dfb5eb1581a23d3b4ce88c5e
+local     ia-local_open-webui
+
+── OLLAMA — MODELOS ──
+NAME                 ID              SIZE      MODIFIED     
+llama3.2:latest      a80c4f17acd5    2.0 GB    22 hours ago    
+qwen2.5:14b          7cdf5a0187d5    9.0 GB    3 days ago      
+qwen2.5-coder:14b    9ec8897f747e    9.0 GB    3 days ago      
+qwen2.5-coder:7b     be9d7356800b    4.7 GB    5 days ago      
+
+── SERVICIOS SYSTEMD ACTIVOS (relevantes) ──
+  cron.service                  loaded active running Regular background program processing daemon
+  docker.service                loaded active running Docker Application Container Engine
+  ollama.service                loaded active running Ollama Service
+  snapd.service                 loaded active running Snap Daemon
+
+── PUERTOS EN ESCUCHA ──
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                               
+LISTEN 0      4096   127.0.0.53%lo:53         0.0.0.0:*                                         
+LISTEN 0      4096         0.0.0.0:8080       0.0.0.0:*                                         
+LISTEN 0      50           0.0.0.0:445        0.0.0.0:*                                         
+LISTEN 0      50           0.0.0.0:139        0.0.0.0:*                                         
+LISTEN 0      4096      127.0.0.54:53         0.0.0.0:*                                         
+LISTEN 0      4096               *:9090             *:*                                         
+LISTEN 0      4096           [::1]:631           [::]:*                                         
+LISTEN 0      4096               *:11434            *:*                                         
+LISTEN 0      4096            [::]:8080          [::]:*                                         
+LISTEN 0      50              [::]:445           [::]:*                                         
+LISTEN 0      50              [::]:139           [::]:*                                         
+
+── HERRAMIENTAS DE DESARROLLO ──
+✅ python3: Python 3.12.3
+✅ python: /tmp/auditoria-cris.sh: línea 46: python: orden no encontrada
+✅ node: v20.20.2
+✅ npm: 10.8.2
+✅ npx: 10.8.2
+✅ go: flag provided but not defined: -version
+✅ java: openjdk 21.0.11 2026-04-21
+✅ javac: javac 21.0.11
+✅ gcc: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+✅ g++: g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+✅ make: GNU Make 4.3
+✅ cmake: cmake version 3.28.3
+✅ git: git version 2.43.0
+✅ curl: curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10
+✅ wget: GNU Wget 1.21.4 hecho en linux-gnu.
+✅ docker: Docker version 29.6.0, build fb59821
+✅ docker-compose: docker-compose version 1.29.2, build unknown
+✅ ollama: ollama version is 0.30.8
+✅ ffmpeg: ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+✅ jq: /tmp/auditoria-cris.sh: línea 46: jq: orden no encontrada
+✅ htop: htop 3.3.0
+✅ btop: /tmp/auditoria-cris.sh: línea 46: btop: orden no encontrada
+✅ nvtop: /tmp/auditoria-cris.sh: línea 46: nvtop: orden no encontrada
+✅ sensors: sensors version 3.6.0 with libsensors version 3.6.0
+
+── SNAP PAQUETES ──
+Nombre             Versión                         Rev    Seguimiento    Editor              Notas
+bare               1.0                             5      latest/stable  canonical**         base
+core20             20260410                        2866   latest/stable  canonical**         base
+core22             20260225                        2411   latest/stable  canonical**         base
+core24             20260410                        1643   latest/stable  canonical**         base
+firefox            152.0-1                         8504   latest/stable  mozilla**           -
+gnome-42-2204      0+git.c1d3d69-sdk0+git.015db9a  247    latest/stable  canonical**         -
+gnome-46-2404      0+git.f1cd5fa-sdk0+git.ca9c59c  153    latest/stable  canonical**         -
+gtk-common-themes  0.1-81-g442e511                 1535   latest/stable  canonical**         -
+mesa-2404          25.0.7-snap211                  1165   latest/stable  canonical**         -
+nativefier         52.0.0                          33     latest/stable  kz6fittycent        -
+open-webui         0.8.12+snap.7354a4f             82     latest/stable  mz2                 desactivado
+snapd              2.75.2                          26865  latest/stable  canonical**         snapd
+telegram-desktop   6.9.3                           7014   latest/stable  telegram-desktop**  -
+thunderbird        140.12.0esr-1                   1155   latest/stable  canonical**         -
+
+── FLATPAK PAQUETES ──
+AnyDesk	com.anydesk.Anydesk	8.0.2	stable	system
+Bitwarden	com.bitwarden.desktop	2026.5.0	stable	system
+Whatsie	com.ktechpit.whatsie	5.1.0	stable	system
+OBS Studio	com.obsproject.Studio	32.1.2	stable	system
+RustDesk	com.rustdesk.RustDesk	1.4.7	stable	system
+ytDownloader	io.github.aandrew_me.ytdn	3.20.3	stable	system
+Bazaar	io.github.kolunmi.Bazaar	0.8.2	stable	system
+Prism Launcher	org.prismlauncher.PrismLauncher	11.0.2	stable	system
+Tor Browser Launcher	org.torproject.torbrowser-launcher	0.3.9	stable	system
+
+── HOME — PROYECTOS ──
+total 1344
+drwxr-x--- 57 david david   4096 jun 19 21:08 .
+drwxr-xr-x  3 root  root    4096 feb 22  2025 ..
+drwxrwxr-x  2 david david   4096 jun 18 23:50 ai-assistant
+drwxrwxr-x  2 david david   4096 jun 18 23:10 ai_assistant_tools
+drwxrwxr-x  6 david david   4096 dic 23 14:59 aic8800d80
+drwxr-x---  2 david david   4096 may 15 18:18 .android
+drwxr-xr-x  5 david david   4096 jun 17 15:11 .anydesk
+-rw-------  1 david david 142855 jun 19 19:39 .bash_history
+-rw-------  1 david david      0 jun 15 22:49 .bash_history-10280.tmp
+-rw-------  1 david david      0 jun 15 22:35 .bash_history-30556.tmp
+-rw-------  1 david david  79417 jun 14 20:35 .bash_history-93901.tmp
+-rw-r--r--  1 david david    220 feb 22  2025 .bash_logout
+-rw-r--r--  1 david david   2050 jun 18 23:39 .bashrc
+drwxrwxr-x  2 david david   4096 jun 14 19:10 bin
+drwxrwxr-x  2 david david   4096 jun 16 14:47 build
+drwx------ 27 david david   4096 jun 19 19:51 .cache
+drwxrwxr-x  6 david david   4096 jun 14 17:23 .clamtk
+drwxrwxr-x  5 david david   4096 jun 18 16:35 .codex
+drwxr-xr-x 53 david david   4096 jun 19 14:43 .config
+drwx------  4 david david   4096 jun 18 14:51 .copilot
+drwxrwxr-x  2 david david   4096 jun 19 21:08 cris-stack
+drwxr-xr-x  3 david david   4096 jun 18 23:37 Descargas
+drwxr-xr-x  3 david david   4096 jun 16 15:52 Documentos
+drwxrwxr-x  3 david david   4096 jun 14 19:21 .dotnet
+drwxr-xr-x  5 david david   4096 jun 19 20:19 Escritorio
+-rw-r--r--  1 david david   3743 nov 12  2025 .face
+drwxrwxr-x  4 david david   4096 jun 14 16:07 Fondos_Top
+drwxr-xr-x  2 david david   4096 may 15 19:11 Games
+-rw-rw-r--  1 david david    475 jun 19 00:00 .gitconfig
+drwx------  4 david david   4096 jun 19 14:23 .gnupg
+drwxrwxr-x  3 david david   4096 jun 14 17:00 go
+drwxrwxr-x  2 david david   4096 may 15 18:14 .gphoto
+-rw-rw-r--  1 david david    509 jun 16 15:50 .gtkrc-2.0
+-rw-r--r--  1 david david    516 feb 22  2025 .gtkrc-xfce
+drwxrwxr-x 13 david david   4096 jun 19 00:37 .hermes
+drwxrwxr-x  3 david david   4096 jun 19 00:10 .hf-cli
+drwxrwxr-x  4 david david   4096 jun 19 15:44 ia-local
+drwxrwxr-x  5 david david   4096 jun 16 15:50 .icons
+drwxr-xr-x  5 david david   4096 jun 18 14:49 Imágenes
+-rw-rw-r--  1 david david 563999 jun 16 14:43 index.html
+-rw-rw-r--  1 david david    648 may 15 17:28 install.log
+drwxrwxr-x  6 david david   4096 jun 18 23:39 interpreter-env
+-rw-rw-r--  1 david david    935 jun 18 23:35 .interpreter_system_prompt.txt
+-rw-------  1 david david     20 may 21  2025 .lesshst
+drwxrwxrwx  4 david david   4096 feb 22  2025 .linuxmint
+drwxr-xr-x  5 david david   4096 feb 22  2025 .local
+drwxrwxr-x  5 david david   4096 jun 16 15:49 McMojave-cursors
+drwx------  4 david david   4096 feb 22  2025 .mozilla
+drwxr-xr-x  2 david david   4096 feb 22  2025 Música
+-rw-------  1 david david      0 jun 14 16:34 nohup.out
+drwxrwxr-x  5 david david   4096 jun 19 00:37 .npm
+drwx------  3 david david   4096 feb 22  2025 .nv
+-rw-rw-r--  1 david david    469 may 27  2025 .nvidia-settings-rc
+drwxr-xr-x  3 david david   4096 jun 19 00:38 .ollama
+drwxrwxr-x  2 david david   4096 jun 18 21:31 ollama-admin
+drwxrwxr-x  9 david david   4096 jun 18 21:38 ollama-copilot-vscode
+drwx------  3 david david   4096 feb 22  2025 .pki
+-rw-r--r--  1 david david    869 may 15 17:41 .profile
+drwxr-xr-x  2 david david   4096 feb 22  2025 Público
+drwx------  2 david david   4096 jun 17 15:44 .putty
+-rw-rw-r--  1 david david   8479 jun 17 21:50 README.md
+drwxrwxr-x  3 david david   4096 may 15 17:08 SanFranciscoFont
+drwx------  6 david david   4096 jun 17 22:38 snap
+drwxrwxr-x  6 david david   4096 may 15 17:28 .spicetify
+drwx------  2 david david   4096 jun 18 22:27 .ssh
+drwxrwxr-x  2 david david   4096 abr 13  2025 .steam
+lrwxrwxrwx  1 david david     30 abr 13  2025 .steampath -> /home/david/.steam/sdk32/steam
+lrwxrwxrwx  1 david david     28 abr 13  2025 .steampid -> /home/david/.steam/steam.pid
+-rw-rw-r--  1 david david  49206 jun 18 22:14 subprocess
+-rw-r--r--  1 david david      0 feb 22  2025 .sudo_as_admin_successful
+-rw-rw-r--  1 david david    338 jun 18 22:17 supervisar.sh
+drwxrwxr-x 18 david david   4096 jun 17 21:25 .themes
+drwxr-xr-x  3 david david   4096 feb 22  2025 .var
+drwxrwxr-x  3 david david   4096 jun 14 16:53 Videos
+drwxr-xr-x  4 david david   4096 jun 15 20:04 Vídeos
+drwxrwxr-x  4 david david   4096 jun 14 19:21 .vscode
+drwxrwxr-x  3 david david   4096 jun 18 14:37 .vscode-shared
+drwxrwxr-x  3 david david   4096 jun 19 00:05 WAN2.2_LoraSet_NSFW
+-rw-rw-r--  1 david david    280 jun 18 22:07 .wget-hsts
+drwxrwxr-x  4 david david   4096 jun 15 21:28 .wine
+drwxrwxr-x  4 david david   4096 feb 23  2025 .wine32
+-rw-------  1 david david     69 jun 19 19:31 .Xauthority
+-rw-------  1 david david 166911 jun 19 21:07 .xsession-errors
+-rw-------  1 david david  52485 jun 19 16:14 .xsession-errors.old
+
+── TEMPERATURA CPU ──
+coretemp-isa-0000
+Core 0:        +36.0°C  (high = +80.0°C, crit = +100.0°C)
+Core 1:        +36.0°C  (high = +80.0°C, crit = +100.0°C)
+Core 2:        +39.0°C  (high = +80.0°C, crit = +100.0°C)
+Core 3:        +37.0°C  (high = +80.0°C, crit = +100.0°C)
+Core 4:        +37.0°C  (high = +80.0°C, crit = +100.0°C)
+Core 5:        +36.0°C  (high = +80.0°C, crit = +100.0°C)
+temp1:        +16.8°C  
+temp2:        +27.8°C  
+temp1:        +40.0°C  
+temp2:        +48.0°C  
+temp3:        +39.0°C  
+temp4:        +43.0°C  
+temp5:        +39.0°C  
+temp6:        +37.0°C  
+
+── DISCO — USO ──
+Montado en                Tamaño Usados  Disp Uso%
+/run                        3,2G    22M  3,1G   1%
+/sys/firmware/efi/efivars   256K   156K   96K  63%
+/                           456G   230G  203G  54%
+/dev/shm                     16G   187M   16G   2%
+/run/lock                   5,0M    16K  5,0M   1%
+/run/qemu                    16G      0   16G   0%
+/boot/efi                   512M   6,2M  506M   2%
+/run/user/1000              3,2G   3,1M  3,2G   1%
+
+═══════════════════════════════════════════════════
+  Informe guardado en: /home/david/cris-stack/auditoria-sistema.txt
+═══════════════════════════════════════════════════

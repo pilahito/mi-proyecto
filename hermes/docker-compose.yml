@@ -1,0 +1,12 @@
+services:
+  hermes-agent:
+    image: nousresearch/hermes-agent:latest
+    container_name: hermes-agent
+    restart: unless-stopped
+    ports:
+      - "8642:8642"
+    environment:
+      API_SERVER_ENABLED: "true"
+      API_SERVER_KEY: "cris-local-key"
+    volumes:
+      - ~/.hermes:/root/.hermes

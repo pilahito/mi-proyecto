@@ -1,0 +1,11 @@
+use_default_settings: true
+server:
+  secret_key: "cris-searxng-2026"
+  limiter: false
+  image_proxy: true
+ui:
+  static_use_hash: true
+search:
+  safe_search: 0
+  autocomplete: ""
+  default_lang: "es"
